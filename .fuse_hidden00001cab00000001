@@ -1,0 +1,37 @@
+2026-07-05 05:16:26,416 - services.youtube_service - INFO - Fetching transcript from YouTube API for video: o126p1QN_RI
+2026-07-05 05:16:26,416 - services.youtube_service - ERROR - Failed to fetch transcript from YouTube API for video o126p1QN_RI: type object 'YouTubeTranscriptApi' has no attribute 'get_transcript'
+2026-07-05 05:16:57,599 - services.youtube_service - INFO - Fetching transcript from YouTube API for video: o126p1QN_RI
+2026-07-05 05:16:58,812 - services.youtube_service - INFO - Cached transcript for video: o126p1QN_RI
+2026-07-05 05:16:58,815 - services.transcript_service - INFO - Cleaning transcript...
+2026-07-05 05:16:58,826 - services.transcript_service - INFO - Splitting transcript with chunk_size=1000, chunk_overlap=200...
+2026-07-05 05:16:58,869 - services.transcript_service - INFO - Created 151 document chunks.
+2026-07-05 05:16:58,870 - services.embedding_service - INFO - Initializing Google Generative AI Embeddings with model: models/text-embedding-004
+2026-07-05 05:16:59,339 - services.vector_store - INFO - Creating FAISS vector store for video: o126p1QN_RI
+2026-07-05 05:16:59,798 - services.vector_store - ERROR - Failed to create/save FAISS vector store: Error embedding content (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/text-embedding-004 is not found for API version v1beta, or is not supported for embedContent. Call ModelService.ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-07-05 05:18:22,118 - services.youtube_service - INFO - Loading transcript from cache for video: o126p1QN_RI
+2026-07-05 05:18:22,119 - services.transcript_service - INFO - Cleaning transcript...
+2026-07-05 05:18:22,129 - services.transcript_service - INFO - Splitting transcript with chunk_size=1000, chunk_overlap=200...
+2026-07-05 05:18:22,176 - services.transcript_service - INFO - Created 151 document chunks.
+2026-07-05 05:18:22,176 - services.embedding_service - INFO - Initializing Google Generative AI Embeddings with model: models/gemini-embedding-001
+2026-07-05 05:18:22,436 - services.vector_store - INFO - Creating FAISS vector store for video: o126p1QN_RI
+2026-07-05 05:18:30,282 - services.vector_store - ERROR - Failed to create/save FAISS vector store: Error embedding content (RESOURCE_EXHAUSTED): 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 100, model: gemini-embedding-1.0\nPlease retry in 29.884094857s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/embed_content_free_tier_requests', 'quotaId': 'EmbedContentRequestsPerMinutePerUserPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-embedding-1.0'}, 'quotaValue': '100'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '29s'}]}}
+2026-07-05 05:19:58,979 - services.youtube_service - INFO - Loading transcript from cache for video: o126p1QN_RI
+2026-07-05 05:19:58,981 - services.transcript_service - INFO - Cleaning transcript...
+2026-07-05 05:19:58,996 - services.transcript_service - INFO - Splitting transcript with chunk_size=2000, chunk_overlap=200...
+2026-07-05 05:19:59,042 - services.transcript_service - INFO - Created 67 document chunks.
+2026-07-05 05:19:59,042 - services.embedding_service - INFO - Initializing Google Generative AI Embeddings with model: models/gemini-embedding-001
+2026-07-05 05:19:59,445 - services.vector_store - INFO - Creating FAISS vector store for video: o126p1QN_RI
+2026-07-05 05:20:24,744 - services.vector_store - INFO - Saved FAISS vector store locally to /media/thowfiq/New Volume/AI/youtubeChatBot/data/vectordb/o126p1QN_RI
+2026-07-05 05:20:24,745 - services.llm_service - INFO - Initializing ChatGoogleGenerativeAI with model: gemini-2.5-flash, temperature: 0.2
+2026-07-05 05:20:24,920 - services.rag_pipeline - INFO - Invoking RAG chain for question: what is langchain
+2026-07-05 05:23:54,047 - services.youtube_service - INFO - Loading transcript from cache for video: o126p1QN_RI
+2026-07-05 05:23:54,059 - services.transcript_service - INFO - Cleaning transcript...
+2026-07-05 05:23:54,077 - services.transcript_service - INFO - Splitting transcript with chunk_size=2000, chunk_overlap=200...
+2026-07-05 05:23:54,184 - services.transcript_service - INFO - Created 67 document chunks.
+2026-07-05 05:23:54,188 - services.embedding_service - INFO - Initializing Google Generative AI Embeddings with model: models/gemini-embedding-001
+2026-07-05 05:23:54,453 - services.vector_store - INFO - Creating FAISS vector store for video: o126p1QN_RI
+2026-07-05 05:24:04,652 - services.vector_store - INFO - Saved FAISS vector store locally to /media/thowfiq/New Volume/AI/youtubeChatBot/data/vectordb/o126p1QN_RI
+2026-07-05 05:24:04,657 - services.llm_service - INFO - Initializing ChatGoogleGenerativeAI with model: gemini-2.5-flash, temperature: 0.2
+2026-07-05 05:24:15,389 - services.llm_service - INFO - Initializing ChatGoogleGenerativeAI with model: gemini-2.5-flash, temperature: 0.2
+2026-07-05 05:24:15,727 - services.rag_pipeline - INFO - Invoking RAG chain for question: what is rag
+2026-07-05 05:24:20,255 - services.llm_service - INFO - Initializing ChatGoogleGenerativeAI with model: gemini-2.5-flash, temperature: 0.2
