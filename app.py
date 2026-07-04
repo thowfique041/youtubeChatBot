@@ -106,7 +106,7 @@ def main():
                         show_error(f"{ERROR_EMBEDDING_FAILED} Details: {e}")
                         
     # Main Chat Area
-    st.title("💬 Chat with YouTube Video")
+    st.title(" Chat with YouTube Video")
     st.markdown("Ask questions about the video content, and get answers based *only* on the transcript.")
     st.markdown("---")
     
@@ -143,7 +143,7 @@ def main():
                 except Exception as e:
                     show_error(f"Error generating response: {e}")
     else:
-        show_info("👈 Paste a YouTube video URL in the sidebar and click **Process Video** to start chatting!")
+        show_info(" Paste a YouTube video URL in the sidebar and click **Process Video** to start chatting!")
 
 if __name__ == "__main__":
     main()
